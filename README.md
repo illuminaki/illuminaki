@@ -26,7 +26,7 @@
 
 ### 🧠 AURA AI — la IA produce, las personas deciden
 
-Los agentes de IA escriben código sin parar. El problema ya no es producirlo, es saber **qué entra a producción y por qué**. Para eso construimos [**AURA AI**](https://aura-ai.dev), una plataforma que orquesta agentes como Claude Code, Codex y OpenCode con el criterio humano en el centro:
+Los agentes de IA escriben código sin parar. El problema ya no es producirlo, es saber **qué entra a producción y por qué**. Para eso construimos [**AURA AI**](https://aura-ai.dev), una plataforma que orquesta agentes como Claude Code, Codex y OpenCode con el criterio humano en el centro.
 
 <img align="right" width="26%" src="img/star-GIF.gif" alt="star" />
 
