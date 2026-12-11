@@ -28,17 +28,9 @@
 
 Los agentes de IA escriben código sin parar. El problema ya no es producirlo, es saber **qué entra a producción y por qué**. Para eso construimos [**AURA AI**](https://aura-ai.dev), una plataforma que orquesta agentes como Claude Code, Codex y OpenCode con el criterio humano en el centro:
 
-| | |
-|---|---|
-| 🖥️ **AURA Desktop** | orquesta varios agentes de IA trabajando en paralelo |
-| 📋 **AURA Tasks** | planifica el trabajo y mide el avance |
-| 🔍 **AURA Review** | revisa cada Pull Request y explica su veredicto |
-
-🇨🇴 Hecho en Medellín · 🚀 Top 50 del programa **AI Native de Ruta N × NVIDIA**
-
 <img align="right" width="26%" src="img/star-GIF.gif" alt="star" />
 
-### <img src="img/cat _working.gif" height="28" /> Sobre mí
+### 👨‍💻 Sobre mí
 
 - 🏗️ **AI Systems Architect** en [AURA AI](https://aura-ai.dev) y **Technical AI Lead** en NOVACODIFY
 - 🤖 Diseño sistemas con **agentes, MCP, Skills y RAG**, y llevo la IA a productos reales
@@ -62,16 +54,6 @@ Los agentes de IA escriben código sin parar. El problema ya no es producirlo, e
       <br/><sub><b>¿Qué son los LLM? IA explicada fácil</b></sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://www.youtube.com/watch?v=5kkxW9wpJt0"><img src="https://img.youtube.com/vi/5kkxW9wpJt0/hqdefault.jpg" alt="MCP Server + Backend" /></a>
-      <br/><sub><b>MCP Server + Backend: conecta LLMs a tu API</b></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://www.youtube.com/watch?v=5ckxXBv39Fc"><img src="https://img.youtube.com/vi/5ckxXBv39Fc/hqdefault.jpg" alt="RAG con n8n y Supabase" /></a>
-      <br/><sub><b>Dale memoria a tu IA: RAG con n8n y Supabase</b></sub>
-    </td>
-  </tr>
 </table>
 
 <p align="center"><a href="https://www.youtube.com/@illuminaki?sub_confirmation=1"><img src="https://img.shields.io/badge/Suscr%C3%ADbete-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Suscríbete" /></a></p>
@@ -90,19 +72,6 @@ Los agentes de IA escriben código sin parar. El problema ya no es producirlo, e
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ruby,rails,ts,js,nodejs,nestjs,python,postgres,docker,git,linux&theme=dark&perline=11" alt="tech stack" />
 </p>
-
-### 📊 GitHub stats
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=illuminaki&theme=dracula" alt="profile details" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=illuminaki&theme=dracula" height="160" alt="stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=illuminaki&theme=dracula" height="160" alt="most commit language" />
-</div>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/illuminaki/illuminaki/output/pacman-contribution-graph-dark.svg">
