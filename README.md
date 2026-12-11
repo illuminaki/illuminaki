@@ -1,16 +1,51 @@
-<h2 align="left">Hi <img src="img/cat _working.gif" height="30" /> I'm Sebastián Agudelo, a Fullstack Developer from Colombia</h2>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bd93f9,100:ff79c6&height=190&section=header&text=Sebasti%C3%A1n%20Agudelo&fontSize=46&fontColor=f8f8f2&animation=fadeIn&fontAlignY=36&desc=Fullstack%20Developer%20%C2%B7%20Medell%C3%ADn%2C%20Colombia&descAlignY=58&descSize=18" width="100%" alt="header" />
 
-###
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF79C6&center=true&vCenter=true&width=620&lines=Ruby+on+Rails+%2B+Hotwire+%2F+Turbo+Frames;AI+integrations%2C+RAG+%26+LLM+agents;Automation+with+n8n+%26+RPA;Web3+%26+TON+Blockchain" alt="Typing SVG" /></a>
+
+<br/>
+
+<a href="https://committers.top/colombia_private">
+  <img src="https://user-badge.committers.top/colombia_private/illuminaki.svg" height="28" alt="GitHub Colombia Ranking" />
+</a>
+
+<sub>🏆 Ranked among the most active GitHub committers in Colombia</sub>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/sebastian-agudelo-alvarez-868901134/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.tiktok.com/@el_illuminaki"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+<a href="mailto:jsagudeloaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+
+</div>
+
+---
+
+<img align="right" width="28%" src="img/star-GIF.gif" alt="star" />
+
+### <img src="img/cat _working.gif" height="28" /> About me
+
+- 🔭 Currently working at [**Riwi**](https://github.com/Riwi-io-Medellin)
+- 🌱 Learning **AI integration & TON Blockchain**
+- 👯 Building community at [**Comunidad Web3 e IA**](https://cafetech.lat/)
+- 🤝 Looking for help with [**Blockchain in Healthcare**](https://zafiroapp.com/)
+- 💬 Ask me about **Ruby on Rails, technical SEO, Turbo Frames, Blockchain & AI**
+- 📂 See all my projects on [**LinkedIn**](https://www.linkedin.com/in/sebastian-agudelo-alvarez-868901134/)
+
+<br clear="right" />
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ruby,rails,js,ts,nodejs,nestjs,python,html,css,postgres,docker,git,linux&theme=dark&perline=13" alt="tech stack" />
+</p>
+
+### 📊 GitHub stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=illuminaki&theme=dracula" alt="profile details" />
 </div>
-
-###
-
-<img align="right" width="30%" src="img/star-GIF.gif" alt="Coding Cat"  />
-
-###
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=illuminaki&theme=dracula" height="160" alt="stats" />
@@ -22,68 +57,12 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=illuminaki&theme=dracula" height="160" alt="most commit language" />
 </div>
 
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" height="30" alt="ruby logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rails/rails-original-wordmark.svg" height="30" alt="rails logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-</div>
-
-###
-
-- 🔭 I’m currently working on [Riwi](https://github.com/Riwi-io-Medellin)
-
-- 🌱 I’m currently learning **Integración IA & TON Blockchain**
-
-- 👯 I’m looking to collaborate on [Comunidad Web3 e IA](https://cafetech.lat/)
-
-- 🤝 I’m looking for help with [Integración Blockchain en Salud](https://zafiroapp.com/)
-
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/sebastian-agudelo-alvarez-868901134/](https://www.linkedin.com/in/sebastian-agudelo-alvarez-868901134/)
-
-- 💬 Ask me about **Ruby on Rails, SEO técnico, Turbo Frames, Blockchain e Inteligencia Artificial**
-
-###
-
-<div align="left">
-  <a href="mailto:jsagudeloaa@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://linkedin.com/in/sebastian-agudelo-alvarez-868901134/">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.tiktok.com/@el_illuminaki">
-    <img src="https://img.shields.io/static/v1?message=TikTok&logo=tiktok&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="tiktok logo"  />
-  </a>
-</div>
-
-
-###
-
-<br clear="both">
-
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/illuminaki/illuminaki/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/illuminaki/illuminaki/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/illuminaki/illuminaki/output/pacman-contribution-graph.svg">
 </picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,100:bd93f9&height=110&section=footer" width="100%" alt="footer" />
